@@ -1,0 +1,23 @@
+# clarinet
+/.cache
+/.clarinet
+/target/
+/clarinet.log
+
+# node (for tests)
+/node_modules
+/coverage
+
+# os
+.DS_Store
+*.pem
+
+# editor
+.idea/
+.vscode/
+
+# env
+.env*
+
+# private working notes
+_internal/

@@ -1,0 +1,12 @@
+[project]
+name = "stak"
+description = "Stack sats for a cause. Bitcoin-aligned bounty pots and community funds, settled in sBTC."
+authors = []
+telemetry = false
+cache_dir = "./.clarinet"
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[[project.requirements]]
+contract_id = "SP3FBR2AGK5H9QBDH3EEN6DF8EK8JY7RX8QJ5SVTE.sip-010-trait-ft-standard"
